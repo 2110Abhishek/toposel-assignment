@@ -1,0 +1,11 @@
+﻿post_id	meta_key	meta_value
+5	_price	240
+5	_rating	3.5
+5	_edit_lock	1774079465:1
+5	_old_price	260
+5	_discount	20
+5	_thumbnail_id	9
+5	product_price	120
+5	product_old_price	260
+5	product_discount	20
+5	product_rating	4.5

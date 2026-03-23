@@ -1,0 +1,5 @@
+﻿post_id	meta_key	meta_value
+6	product_price	240
+6	product_old_price	260
+6	product_discount	20
+6	product_rating	3.5
